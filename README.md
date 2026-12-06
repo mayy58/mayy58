@@ -20,7 +20,7 @@ Desarrollo guiado por especificaciones: escribo los requisitos y escenarios ante
 ### 🧰 Tecnologías
 
 - **Bases (facultad y bootcamp):** JavaScript · Java · SQL · HTML · CSS · Git
-- **Usadas en proyectos:** React · Node.js · Express · TypeScript · Vite · Vitest · Flutter/Dart · PostgreSQL · MySQL · SQLite
+- **Usadas en proyectos:** React · Node.js · Express · TypeScript · Vite · Vitest · Flutter/Dart · Spring Boot · PostgreSQL · MySQL · SQLite
 
 ### 🎓 Formación
 
