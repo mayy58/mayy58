@@ -1,6 +1,6 @@
 ## Hola 👋, soy Mayra
 
-Estudiante de 4° año de **Ingeniería en Sistemas de Información** (UTN FRM) y desarrolladora **Full Stack Jr** en Mendoza, Argentina.
+Estudiante de 4° año de **Ingeniería en Sistemas de Información** (UTN FRM) y desarrolladora **Full Stack** en Mendoza, Argentina.
 Estoy buscando mi primera experiencia en IT: puesto junior, trainee o pasantía.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mayra-mu%C3%B1oz-pinto-b177b821a/)
